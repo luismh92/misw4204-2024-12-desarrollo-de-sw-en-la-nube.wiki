@@ -1,4 +1,4 @@
-## Aplicacion WEB IDRL
+## Aplicacion WEB IDRL - Grupo 15
 ### Integrantes
 
 
