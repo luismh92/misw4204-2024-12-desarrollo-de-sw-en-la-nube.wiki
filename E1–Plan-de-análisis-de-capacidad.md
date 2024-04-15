@@ -65,3 +65,7 @@ múltiples tareas de procesamiento de video en fondo.
 Locust será configurado para ejecutar estas pruebas, simulando peticiones a la API desde 
 múltiples usuarios para observar el comportamiento y la respuesta del sistema bajo carga. Locust 
 no correrá en Docker y se configurará en el puerto 8089.
+
+El documento del plan de análisis se encuentra en el siguiente link
+
+https://uniandes-my.sharepoint.com/:b:/r/personal/cc_pena2_uniandes_edu_co/Documents/Entrega%20Nube/E1%20-%20Plan%20de%20an%C3%A1lisis%20de%20capacidad%20(Grupo15).pdf?csf=1&web=1&e=40q0bf
