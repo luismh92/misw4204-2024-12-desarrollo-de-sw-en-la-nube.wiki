@@ -1,6 +1,6 @@
 * Semana 1, 2
   * [Documento de arquitecturas]()
-  * [Plan de Pruebas]()
+  * [E1- Plan de análisis de  capacidad]()
 * Semana 3, 4
   * [Sustentacion - Video]()
 
