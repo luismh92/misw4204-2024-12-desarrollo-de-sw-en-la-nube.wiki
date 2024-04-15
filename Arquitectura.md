@@ -26,3 +26,7 @@ Backend: FastApi, Python, Celery, Redis
 DataBase: PostgresSQL 
 
 Despliegue: Docker 
+
+El documento se puede descargar en el siguiente enlace
+
+https://uniandes-my.sharepoint.com/:b:/r/personal/cc_pena2_uniandes_edu_co/Documents/Entrega%20Nube/E1-%20Arquitectura%20de%20la%20aplicacio%CC%81n-2.pdf?csf=1&web=1&e=EcYEIs
