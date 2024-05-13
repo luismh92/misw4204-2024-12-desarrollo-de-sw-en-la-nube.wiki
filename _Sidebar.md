@@ -11,4 +11,6 @@
 
 * Semana 6
   * [Sustentación entrega cuatro]()
+  * [E4-Análisis de capacidad]()
+  * [E4-Arquitectura de la aplicación]()
 
