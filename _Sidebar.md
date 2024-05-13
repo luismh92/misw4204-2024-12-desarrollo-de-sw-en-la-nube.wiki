@@ -10,7 +10,4 @@
   * [Sustentación entrega tres](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4204%2D2024%2D12%2Ddesarrollo%2Dde%2Dsw%2Den%2Dla%2Dnube%2Fsemana%205)
 
 * Semana 6
-  * [Sustentación entrega cuatro]()
-  * [E4-Análisis de capacidad]()
-  * [E4-Arquitectura de la aplicación]()
-
+  * [Sustentación entrega cuatro](https://uniandes-my.sharepoint.com/:f:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4204-2024-12-desarrollo-de-sw-en-la-nube/semana%206?csf=1&web=1&e=o9M3P3)
