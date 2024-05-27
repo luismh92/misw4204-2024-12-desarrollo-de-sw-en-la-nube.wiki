@@ -15,3 +15,4 @@
 * Semana 8
   * [Sustentación entrega 5]()
   * [E5‐Arquitectura de la aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbpY52EWtZ5AtcxkXLi-YzoBag9M9KQBokOqfKnQ868idw?e=YfJMFY)
+  * [E5 – Plan de análisis de capacidad]()
