@@ -11,3 +11,6 @@
 
 * Semana 6
   * [Sustentación entrega cuatro](https://uniandes-my.sharepoint.com/:f:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4204-2024-12-desarrollo-de-sw-en-la-nube/semana%206?csf=1&web=1&e=o9M3P3)
+
+* Semana 8
+ * [Sustentación entrega 5]
